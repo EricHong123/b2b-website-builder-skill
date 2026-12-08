@@ -1,0 +1,4 @@
+interface:
+  display_name: "B2B website builder skill"
+  short_description: "建立首期英文的 B2B 询盘站，接入 WordPress 与 Agent，并支持后续增语种"
+  default_prompt: "使用 $b2b-website-builder-skill 根据我的企业资料制作首期仅英文的 B2B 网站，预留后续语言扩展，并准备 Agent 接入和客户检查表。"

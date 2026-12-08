@@ -1,10 +1,10 @@
 ---
-name: export-site-kit
+name: b2b-website-builder-skill
 description: 用企业资料制作首期英文、可逐步增加语言的 B2B 询盘网站，或迁移已有站点，交付 Next.js 静态前台、本地预览、WordPress 或原生 Agent 内容接入方案、单 VPS 部署规划及客户版 SEO/GEO 上线检查表。适用于可复制的客户建站与资料交付。
 license: MIT
 ---
 
-# Export Site Kit（外贸建站工具包）
+# B2B website builder skill
 
 先确认用户这次要拿到什么。只要客户检查表时，直接取用客户资料包。要求建站时，在客户自己的目录生成实际网站源码、可运行的预览和简短的验证结果。要求设计接入或上线时，再进入对应流程。
 
