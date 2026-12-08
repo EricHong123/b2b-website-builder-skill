@@ -1,3 +1,2 @@
 source_id,group_id,source_slug,locale,title,body_source,source_revision,workflow_state,planned_path,last_deployed_release
 EXAMPLE-A1,EXAMPLE-G1,meter-selection,en,Choosing a meter,example-en.md,example-revision,draft,/meter-selection/,
-EXAMPLE-A1,EXAMPLE-G1,meter-selection,es,Cómo elegir un medidor,example-es.md,example-revision,draft,/es/blog/meter-selection/,

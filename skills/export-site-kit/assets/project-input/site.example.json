@@ -8,7 +8,7 @@
     "agent": "agent.example.com"
   },
   "brand": { "display_name": null, "logo_asset": null },
-  "languages": { "default": "en", "requested": ["en", "es"], "verified_live": [] },
+  "languages": { "default": "en", "requested": ["en"], "planned": [], "verified_live": [] },
   "article_routes": {
     "default": "/{source_slug}/",
     "translation": "/{locale}/blog/{source_slug}/",
