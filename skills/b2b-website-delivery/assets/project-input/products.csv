@@ -1,0 +1,2 @@
+product_id,sku,category,name,locale,spec_name,spec_value,spec_unit,media_id,document_ref,fact_source,approved_for_public
+EXAMPLE-P1,EXAMPLE-M1,Example instruments,Example meter,en,Length,100,mm,EXAMPLE-IMG1,,fictional-example-only,false

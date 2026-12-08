@@ -1,0 +1,4 @@
+interface:
+  display_name: "B2B 独立站建站与交付"
+  short_description: "整理客户建站资料，交付支持多语种、WordPress 与 Agent 的 B2B 独立站"
+  default_prompt: "使用 $b2b-website-delivery 根据我的企业资料制作多语种 B2B 网站，并准备 Agent 接入和客户检查表。"

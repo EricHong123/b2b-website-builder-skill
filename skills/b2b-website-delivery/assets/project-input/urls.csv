@@ -1,0 +1,3 @@
+old_path,locale,content_id,intended_action,target_path,expected_status,reason
+/meter-selection/,en,EXAMPLE-A1,keep,/meter-selection/,200,preserve article
+/old-selection/,en,EXAMPLE-A1,redirect,/meter-selection/,301,equivalent replacement

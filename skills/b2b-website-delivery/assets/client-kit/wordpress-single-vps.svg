@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="860" viewBox="0 0 1500 860" role="img" aria-labelledby="title desc">
+  <title id="title">WordPress 与 Agent 单 VPS 建站方案</title>
+  <desc id="desc">内容团队经 Agent 和 WordPress 更新内容。构建器验证静态页面后切换版本。访客经 HTTPS 代理访问网站，询盘先存储后通知。服务器外另存备份。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L9 5L0 9Z" fill="#29665c"/></marker>
+    <style>
+      text { font-family: 'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif; fill:#122d30 }
+      .title { font-size:42px; font-weight:700 } .sub { font-size:23px; fill:#486360 }
+      .label { font-size:21px; font-weight:600; fill:#227367 } .head { font-size:27px; font-weight:650 }
+      .copy { font-size:21px; fill:#385655 } .wire { fill:none; stroke:#29665c; stroke-width:3; }
+      .box { fill:#fff; stroke:#a8c8c0; stroke-width:2 }
+    </style>
+  </defs>
+  <rect width="1500" height="860" fill="#fff"/>
+  <text class="title" x="60" y="74">WordPress 与 Agent 单 VPS 建站方案</text>
+  <text class="sub" x="60" y="117">新项目部署设计 · 内容发布、网站访问和询盘共用一台客户服务器</text>
+  <rect x="60" y="165" width="1380" height="565" rx="23" fill="#f0f7f4" stroke="#6d9e91" stroke-width="2"/>
+  <text class="label" x="90" y="211">客户 VPS</text>
+  <text class="copy" x="1404" y="211" text-anchor="end">公开站点、CMS 和运营后台分别使用独立域名</text>
+  <rect class="box" x="94" y="254" width="390" height="152" rx="14"/>
+  <text class="head" x="119" y="303">Agent 运营后台</text>
+  <text class="copy" x="119" y="344">编辑人员起草、翻译和审核</text>
+  <text class="copy" x="119" y="374">通过已接入的 Connector 提交</text>
+  <path class="wire" d="M486 330h63"/>
+  <rect class="box" x="555" y="254" width="390" height="152" rx="14"/>
+  <text class="head" x="580" y="303">WordPress 内容管理</text>
+  <text class="copy" x="580" y="344">保存产品、文章、译文和媒体</text>
+  <text class="copy" x="580" y="374">内容变更进入发布队列</text>
+  <path class="wire" d="M947 330h63"/>
+  <rect class="box" x="1016" y="254" width="390" height="152" rx="14"/>
+  <text class="head" x="1041" y="303">构建与验证</text>
+  <text class="copy" x="1041" y="344">Next.js 读取内容快照</text>
+  <text class="copy" x="1041" y="374">检查正文、URL 和多语种关联</text>
+  <path class="wire" d="M1210 408v95"/>
+  <text class="copy" x="1228" y="465">通过后切换版本</text>
+  <rect class="box" x="1016" y="511" width="390" height="152" rx="14"/>
+  <text class="head" x="1041" y="560">公开静态站点</text>
+  <text class="copy" x="1041" y="601">提供当前版本的页面与资源</text>
+  <text class="copy" x="1041" y="631">保留上一成功版本供回滚</text>
+  <path class="wire" d="M947 588h63"/>
+  <rect class="box" x="555" y="511" width="390" height="152" rx="14"/>
+  <text class="head" x="580" y="560">HTTPS 边缘代理</text>
+  <text class="copy" x="580" y="601">访问请求送往静态站点</text>
+  <text class="copy" x="580" y="631">询盘请求送往接收服务</text>
+  <path class="wire" d="M553 588h-63"/>
+  <rect class="box" x="94" y="511" width="390" height="152" rx="14"/>
+  <text class="head" x="119" y="560">询盘接收服务</text>
+  <text class="copy" x="119" y="601">先保存买家提交，再发送通知</text>
+  <text class="copy" x="119" y="631">邮件失败可从队列重试</text>
+  <path class="wire" d="M748 772V671"/>
+  <path class="wire" d="M283 665v103"/>
+  <g fill="#29665c"><path d="M549 330l-13 -8v16z M1010 330l-13 -8v16z M1210 504l-8 -13h16z M1010 588l-13 -8v16z M490 588l13 -8v16z M748 670l-8 13h16z M283 768l-8 -13h16z"/></g>
+  <text class="head" x="283" y="812" text-anchor="middle">收件邮箱</text>
+  <text class="head" x="748" y="812" text-anchor="middle">访客与搜索引擎</text>
+  <text class="copy" x="1406" y="810" text-anchor="end">数据库、媒体和配置另做异机备份</text>
+</svg>

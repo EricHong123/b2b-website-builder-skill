@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="940" viewBox="0 0 1440 940" role="img" aria-labelledby="title desc">
+  <title id="title">B2B 独立站建站架构 · 脱敏版</title>
+  <desc id="desc">运营人员通过 AI Agent 编辑内容并发布到 WordPress。构建服务器读取 WordPress REST API 与站点配置，使用 Next.js 静态导出并校验，随后把产物发布到静态托管。访客与搜索引擎直接访问静态页面，询盘通过第三方表单服务发送邮件。</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", sans-serif; fill: #182b40; }
+      .headline { font-size: 42px; font-weight: 700; }
+      .subtitle { font-size: 18px; fill: #4c6278; }
+      .badge { font-size: 16px; font-weight: 700; fill: #1e5265; }
+      .section { font-size: 20px; font-weight: 700; letter-spacing: 1px; }
+      .card { fill: #fff; stroke-width: 1.45px; }
+      .name { font-size: 24px; font-weight: 700; }
+      .copy { font-size: 17px; fill: #435a71; }
+      .step { font-size: 15px; font-weight: 700; fill: #435f77; text-anchor: middle; }
+      .url { font-size: 16px; fill: #263f59; }
+      .flow { fill: none; stroke: #55718a; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .trigger { stroke-dasharray: 5 5; }
+    </style>
+  </defs>
+
+  <rect width="1440" height="940" fill="#f7f9fc"/>
+  <rect x="44" y="40" width="6" height="78" rx="3" fill="#11807c"/>
+  <text class="headline" x="68" y="76">B2B 独立站建站架构</text>
+  <text class="subtitle" x="69" y="111">静态网站 · Headless WordPress · AI 运营后台</text>
+  <rect x="1268" y="49" width="127" height="38" rx="19" fill="#e6f1f3"/>
+  <text class="badge" x="1331.5" y="74" text-anchor="middle">脱敏分享版</text>
+
+  <!-- Content and editorial workflow, left to right -->
+  <rect x="44" y="149" width="1352" height="188" rx="18" fill="#e8f4f1" stroke="#cfe4df"/>
+  <text class="section" x="69" y="183">内容管理</text>
+  <text class="subtitle" x="1370" y="182" text-anchor="end">运营后台与内容库</text>
+
+  <g stroke="#c6dfd9">
+    <rect class="card" x="69" y="204" width="298" height="110" rx="13"/>
+    <rect class="card" x="459" y="204" width="369" height="110" rx="13"/>
+    <rect class="card" x="951" y="204" width="420" height="110" rx="13"/>
+  </g>
+  <text class="name" x="93" y="246">运营人员</text>
+  <text class="copy" x="93" y="279">发起任务、复核内容与译文</text>
+  <text class="name" x="483" y="244">AI 运营后台</text>
+  <text class="copy" x="483" y="274">Vue 控制台 · FastAPI Agent</text>
+  <text class="copy" x="483" y="296">起草、翻译、审核与发布</text>
+  <text class="name" x="976" y="244">Headless WordPress</text>
+  <text class="copy" x="976" y="274">管理文章、产品字段与媒体</text>
+  <text class="copy" x="976" y="296">通过 REST API 提供内容与译文</text>
+
+  <path class="flow" d="M368 259 H453 M446 254 L453 259 L446 264"/>
+  <text class="step" x="411" y="245">发起任务</text>
+  <path class="flow" d="M829 259 H945 M938 254 L945 259 L938 264"/>
+  <text class="step" x="889" y="245">读取与发布</text>
+
+  <!-- Build workflow, right to left. The API path and release trigger are distinct. -->
+  <rect x="44" y="380" width="1352" height="192" rx="18" fill="#edf2fb" stroke="#dbe4f4"/>
+  <text class="section" x="69" y="414">构建与发布</text>
+  <text class="subtitle" x="1370" y="414" text-anchor="end">VPS 构建环境</text>
+
+  <g stroke="#d5e0f2">
+    <rect class="card" x="69" y="433" width="359" height="113" rx="13"/>
+    <rect class="card" x="513" y="433" width="367" height="113" rx="13"/>
+    <rect class="card" x="965" y="433" width="406" height="113" rx="13"/>
+  </g>
+  <text class="name" x="93" y="475">发布前校验</text>
+  <text class="copy" x="93" y="502">校验文章输出与 URL</text>
+  <text class="copy" x="93" y="525">Sitemap、canonical、hreflang</text>
+  <text class="name" x="537" y="475">Next.js 静态构建</text>
+  <text class="copy" x="537" y="502">Next.js 14 · React 18</text>
+  <text class="copy" x="537" y="525">TypeScript · Tailwind CSS 3</text>
+  <text class="name" x="989" y="475">准备构建数据</text>
+  <text class="copy" x="989" y="502">WordPress 内容、JSON 快照与媒体</text>
+  <text class="copy" x="989" y="525">按变更范围执行文章或全站构建</text>
+
+  <path class="flow trigger" d="M674 315 V426"/>
+  <path class="flow" d="M669 421 L674 428 L679 421"/>
+  <rect x="608" y="347" width="132" height="23" rx="11.5" fill="#f7f9fc"/>
+  <text class="step" x="674" y="364">提交重建任务</text>
+
+  <path class="flow" d="M1172 315 V427 M1167 420 L1172 427 L1177 420"/>
+  <rect x="1096" y="347" width="152" height="23" rx="11.5" fill="#f7f9fc"/>
+  <text class="step" x="1172" y="364">构建时读取 REST</text>
+  <path class="flow" d="M964 489 H886 M893 484 L886 489 L893 494"/>
+  <text class="step" x="924" y="475">供给数据</text>
+  <path class="flow" d="M512 489 H434 M441 484 L434 489 L441 494"/>
+  <text class="step" x="471" y="475">导出产物</text>
+
+  <!-- Delivery and side effects, left to right -->
+  <rect x="44" y="615" width="1352" height="191" rx="18" fill="#f0f2f7" stroke="#dde3ec"/>
+  <text class="section" x="69" y="649">公开访问与询盘</text>
+
+  <g stroke="#d7dfea">
+    <rect class="card" x="69" y="669" width="359" height="112" rx="13"/>
+    <rect class="card" x="513" y="669" width="367" height="112" rx="13"/>
+    <rect class="card" x="965" y="669" width="406" height="112" rx="13"/>
+  </g>
+  <text class="name" x="93" y="712">静态站点托管</text>
+  <text class="copy" x="93" y="740">Apache 提供 HTML、样式与资源</text>
+  <text class="copy" x="93" y="762">产品页、博客与多语言页面</text>
+  <text class="name" x="537" y="712">访客与搜索引擎</text>
+  <text class="copy" x="537" y="740">访客浏览、切换语言、提交询盘</text>
+  <text class="copy" x="537" y="762">爬虫读取静态内容和站点地图</text>
+  <text class="name" x="989" y="712">询盘通知与转化</text>
+  <text class="copy" x="989" y="740">第三方表单服务发送邮件通知</text>
+  <text class="copy" x="989" y="762">提交成功后记录 GA4 / Ads 转化</text>
+
+  <path class="flow" d="M235 547 V663 M230 656 L235 663 L240 656"/>
+  <rect x="172" y="581" width="126" height="23" rx="11.5" fill="#f7f9fc"/>
+  <text class="step" x="235" y="598">rsync 发布</text>
+  <path class="flow" d="M429 725 H507 M500 720 L507 725 L500 730"/>
+  <text class="step" x="470" y="711">提供页面</text>
+  <path class="flow" d="M881 725 H959 M952 720 L959 725 L952 730"/>
+  <text class="step" x="921" y="711">提交表单</text>
+
+  <rect x="44" y="831" width="1352" height="65" rx="14" fill="#fff" stroke="#dce5ef"/>
+  <text x="69" y="870" font-size="18" font-weight="700">多语种文章</text>
+  <text class="url" x="218" y="870">英文源页 /{source_slug}/</text>
+  <path d="M456 850 V878 M835 850 V878" stroke="#dbe4ee" stroke-width="1"/>
+  <text class="url" x="483" y="870">译文 /{locale}/blog/{source_slug}/</text>
+  <text class="url" x="862" y="870">英语原文与已发布译文共享同一源 slug</text>
+</svg>

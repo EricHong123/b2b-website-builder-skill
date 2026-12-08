@@ -1,0 +1,20 @@
+{
+  "project": "fictional-local-preview",
+  "content_owner": "wordpress",
+  "hosting_plan": "single-vps",
+  "hosts": {
+    "public": "www.example.com",
+    "cms": "cms.example.com",
+    "agent": "agent.example.com"
+  },
+  "brand": { "display_name": null, "logo_asset": null },
+  "languages": { "default": "en", "requested": ["en", "es"], "verified_live": [] },
+  "article_routes": {
+    "default": "/{source_slug}/",
+    "translation": "/{locale}/blog/{source_slug}/",
+    "translated_title_changes_slug": false
+  },
+  "inquiries": { "receiver_role": null, "handler_verified": false },
+  "analytics": { "provider": null, "verified_success_event": null },
+  "content_approver_role": null
+}
